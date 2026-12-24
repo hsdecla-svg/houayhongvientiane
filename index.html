@@ -10,45 +10,197 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
 
-    <!-- Font Owesome icon -->
+    <!-- Font Awesome icon -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css"
         integrity="sha512-HK5fgLBL+xu6dm/Ii3z4xhlSUyZgTT9tuc/hSrtw6uzJOvgRr2a9jyxxT1ely+B+xFAmJKVSTbpM/CuL7qxO8w=="
         crossorigin="anonymous" />
     <!-- Default main Css -->
     <link rel="stylesheet" href="style.css">
 
-    <title>Colorib Dream Theme | Web Design Lab</title>
+    <title>Houay Hong Vientiane | Workshop &amp; Community</title>
+
+    <style>
+        :root {
+            --soft-blue: #dcebf7;
+            --soft-blue-hover: #c7dff2;
+            --accent-blue: #5c8ab5;
+            --accent-blue-dark: #48739c;
+            --light-gray: #f4f6f8;
+            --border-gray: #d6dde5;
+            --text-dark: #111111;
+            --text-muted: #444444;
+        }
+
+        body {
+            background-color: var(--light-gray) !important;
+            color: var(--text-dark) !important;
+        }
+
+        /* Header & Logo */
+        .header {
+            background-color: #ffffff !important;
+            border-bottom: 1px solid var(--border-gray);
+        }
+
+        .logoSection {
+            background-color: var(--soft-blue) !important;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .imgLogo {
+            max-height: 64px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .header .menu ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .header .menu ul li a,
+        .menu a {
+            color: #111111 !important;
+            text-decoration: none !important;
+            font-weight: 600 !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+        }
+
+        .header .menu ul li a:hover,
+        .menu a:hover {
+            color: var(--accent-blue-dark) !important;
+        }
+
+        .header .social-icon .icon a,
+        .social-icon .icon a i {
+            color: #333333 !important;
+            margin-right: 0.6rem;
+        }
+
+        .header .social-icon .icon a:hover,
+        .social-icon .icon a:hover i {
+            color: var(--accent-blue-dark) !important;
+        }
+
+        /* Buttons (override Bootstrap warning / primary) */
+        .btn-warning,
+        .btn-primary,
+        .btn-own,
+        .box-btn.btn-own {
+            background-color: var(--soft-blue) !important;
+            border-color: var(--border-gray) !important;
+            color: #111111 !important;
+        }
+
+        .btn-warning:hover,
+        .btn-primary:hover,
+        .btn-own:hover,
+        .box-btn.btn-own:hover {
+            background-color: var(--soft-blue-hover) !important;
+            border-color: var(--accent-blue) !important;
+            color: #111111 !important;
+        }
+
+        /* Sections */
+        .slider-section {
+            background-color: var(--soft-blue) !important;
+            color: #111111 !important;
+            padding: 4.5rem 0;
+        }
+
+        .slider-section h1,
+        .slider-section h3 {
+            color: #111111 !important;
+        }
+
+        .feature,
+        .application-form,
+        .instructor-section {
+            background-color: #ffffff !important;
+            border-top: 1px solid var(--border-gray);
+            border-bottom: 1px solid var(--border-gray);
+        }
+
+        .welcome,
+        .pricing {
+            background-color: var(--light-gray) !important;
+        }
+
+        .box {
+            background-color: #ffffff !important;
+            border: 1px solid var(--border-gray);
+            border-radius: 8px;
+            padding: 1.5rem;
+        }
+
+        .application-form input,
+        .application-form select {
+            width: 100%;
+            padding: 0.6rem 0.75rem;
+            margin-bottom: 1rem;
+            background-color: var(--light-gray);
+            border: 1px solid var(--border-gray);
+            border-radius: 6px;
+            color: #111111;
+        }
+
+        .footer {
+            background-color: #e9eef3 !important;
+            color: #111111 !important;
+            border-top: 1px solid var(--border-gray);
+        }
+
+        .footer a {
+            color: var(--text-muted) !important;
+            display: block;
+            text-decoration: none;
+            margin-bottom: 0.35rem;
+        }
+
+        .footer a:hover {
+            color: var(--accent-blue-dark) !important;
+        }
+    </style>
 </head>
 
-<body>
+<body id="home">
     <!-- Header section -->
     <div class="container-fluid header">
-        <div class="row">
-            <div class="col-3 bg-warning logoSection p-2">
-                <img src="img/logo.webp" class="imgLogo p-4" alt="logo">
+        <div class="row align-items-center">
+            <div class="col-3 logoSection p-2">
+                <a href="#home" aria-label="Home">
+                    <img src="img/logo.webp" class="imgLogo p-2" alt="Company Logo">
+                </a>
             </div>
             <div class="col-9">
-                <div class="row">
+                <div class="row align-items-center">
                     <div class="col-6 menu">
                         <ul>
-                            <li><a href="#">Home</a></li>
-                            <li><a href="#">Courses</a></li>
-                            <li><a href="#">News</a></li>
-                            <li><a href="#">Pages</a></li>
-                            <li><a href="#">Contact</a></li>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#workshop">Workshop</a></li>
+                            <li><a href="#contact">Contact</a></li>
                         </ul>
                     </div>
                     <div class="col-6 social-icon">
-                        <div class="row">
-                            <div class="col-5 icon">
-                                <a href=""><i class="fas fa-search"></i></a>
-                                <a href=""><i class="fab fa-facebook"></i></a>
-                                <a href=""><i class="fab fa-instagram"></i></a>
-                                <a href=""><i class="fab fa-twitter"></i></a>
-                                <a href=""><i class="fab fa-dribbble"></i></a>
+                        <div class="row align-items-center">
+                            <div class="col-7 icon">
+                                <a href="#workshop" aria-label="Search"><i class="fas fa-search"></i></a>
+                                <a href="#contact" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                                <a href="#contact" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#contact" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#contact" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
                             </div>
-                            <div class="col-4 header-btn">
-                                <a href="#" class="btn btn-warning">Get Started</a>
+                            <div class="col-5 header-btn">
+                                <a href="#contact" class="btn btn-warning">Get Started</a>
                             </div>
                         </div>
                     </div>
@@ -61,11 +213,11 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 slider-content">
-                    <h3>Best Options for you</h3>
-                    <h1>Drive safe & get lichence</h1>
-                    <div class="slider-btn">
-                        <a href="#" class="btn btn-warning px-4">Contact Us</a>
-                        <a href="#" class="btn btn-primary px-4">See Courses</a>
+                    <h3>Let's create wonderful stories with us at houeyhong center</h3>
+                    <h1>Your life is like vertical thread, mine is like a horizontal thread</h1>
+                    <div class="slider-btn mt-3">
+                        <a href="#contact" class="btn btn-warning px-4 me-2">Contact Us</a>
+                        <a href="#workshop" class="btn btn-primary px-4">See Courses</a>
                     </div>
                 </div>
             </div>
@@ -73,16 +225,15 @@
     </section>
 
     <!-- Feature Section started -->
-    <section class="feature">
+    <section id="workshop" class="feature py-5">
         <div class="container">
             <div class="row">
                 <div class="col-lg-4 col-md-4 col-sm-12">
                     <div class="content content-center">
                         <span>Why choose us ?</span>
-                        <h2>Our feature</h2>
-                        <p class="paragraph">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-                            tempor incididunt ut labore et dolore magna aliqua viverra maecenas facilisis. </p>
-                        <a href="#" class="btn btn-own">See Courses</a>
+                        <h2>Our workshop</h2>
+                        <p class="paragraph">We offer workshops in natural dyes, and  weaving.   There is also a speciality workshop in "ikat", a resistance dying technique. .</p>
+                        <a href="#workshop" class="btn btn-own">Workshop</a>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-4 col-sm-12">
@@ -101,279 +252,231 @@
                         <h3>Any Time Any Location</h3>
                     </div>
                 </div>
-
-
             </div>
         </div>
     </section>
 
-    <!-- Welcome section  started -->
-    <section class="container welcome">
-        <div class="row">
+    <!-- Welcome / About section started -->
+    <section id="about" class="container welcome py-5">
+        <div class="row align-items-center">
             <div class="col-lg-6 col-md-12 col-sm-12 welcome-img">
-                <img src="img/video-bg.jpg" alt="">
+                <img src="img/video-bg.jpg" alt="" class="img-fluid rounded">
             </div>
             <div class="col-lg-6 col-md-12 col-sm-12 shadow-wrap">
                 <div class="content content-center">
-                    <span>Welcome to Online trafic school</span>
+                    <span>Special lessons</span>
                     <h2>looking for lessons?</h2>
-                    <p class="paragraph">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                        incididunt ut labore et dolore magna aliqua. Quis ipsum vidnas accumsan lacus vel facilisis.
+                    <p class="paragraph">﻿For textile enthusiasts who are  keen to master more advanced techniques, we have 1-3 day courses in the resistance dye weaving method, ikat, and an intensive 6 day or 1 month course in natural colours.
                     </p>
-                    <a href="#" class="btn btn-own">Learn More</a>
+                    <a href="#contact" class="btn btn-own">Learn More</a>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Contact Form Started -->
-    <section class="application-form">
+        <!-- Contact Form Started -->
+    <section id="contact" class="application-form py-5">
         <div class="container">
             <div class="content text-center">
-                <span>Giving Best Options For You</span>
+                <span>Workshop Reservation</span>
                 <h2 class="p-3">Application Form</h2>
             </div>
-            <form class="row form">
+
+            <!-- FormSubmit経由で houeyhongcenter@gmail.com に送信 -->
+            <form action="https://formsubmit.co/houeyhongcenter@gmail.com" method="POST" class="row form g-3">
+                <!-- FormSubmit 設定項目 -->
+                <input type="hidden" name="_subject" value="New Workshop Booking - Houey Hong Center">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_captcha" value="false">
+
+                <!-- 1. お名前 -->
                 <div class="col-lg-4 col-md-6 col-sm-12">
-                    <input type="text" placeholder="Your Name">
+                    <label for="fullName" class="form-label fw-bold">Your Name <span class="text-danger">*</span></label>
+                    <input type="text" id="fullName" name="Name" placeholder="Your Full Name" required>
                 </div>
+
+                <!-- 2. メールアドレス -->
                 <div class="col-lg-4 col-md-6 col-sm-12">
-                    <input type="text" placeholder="Your Name">
+                    <label for="email" class="form-label fw-bold">Email Address <span class="text-danger">*</span></label>
+                    <input type="email" id="email" name="Email" placeholder="example@email.com" required>
                 </div>
+
+                <!-- 3. 電話番号 / WhatsApp（任意） -->
                 <div class="col-lg-4 col-md-6 col-sm-12">
-                    <input type="text" placeholder="Your Name">
+                    <label for="whatsapp" class="form-label fw-bold">Phone / WhatsApp (Optional)</label>
+                    <input type="tel" id="whatsapp" name="Phone / WhatsApp" placeholder="WhatsApp number (if available)">
                 </div>
+
+                <!-- 4. 訪問日（カレンダー選択） -->
                 <div class="col-lg-4 col-md-6 col-sm-12">
-                    <input type="text" placeholder="Your Name">
+                    <label for="visitDate" class="form-label fw-bold">Visit Date <span class="text-danger">*</span></label>
+                    <input type="date" id="visitDate" name="Visit Date" required>
                 </div>
+
+                <!-- 5. 訪問時間（9:00 AM / 1:30 PM の2択） -->
                 <div class="col-lg-4 col-md-6 col-sm-12">
-                    <select name="" id="course">
-                        <option value="">Course Type</option>
-                        <option value="">Safe Driving Course</option>
-                        <option value="">Motorhome Drivers</option>
+                    <label for="visitTime" class="form-label fw-bold">Preferred Time <span class="text-danger">*</span></label>
+                    <select id="visitTime" name="Preferred Time" required>
+                        <option value="" disabled selected>Select Time</option>
+                        <option value="9:00 AM">9:00 AM</option>
+                        <option value="1:30 PM">1:30 PM</option>
                     </select>
                 </div>
+
+                <!-- 6. コース選択（8種類） -->
                 <div class="col-lg-4 col-md-6 col-sm-12">
-                    <select name="" id="car">
-                        <option value="">Car Type</option>
-                        <option value="">Hatchback</option>
-                        <option value="">Sedan</option>
+                    <label for="course" class="form-label fw-bold">Workshop Course <span class="text-danger">*</span></label>
+                    <select id="course" name="Workshop Course" required>
+                        <option value="" disabled selected>Select Course</option>
+                        <option value="① Natural Dyes (Half day) 9:00AM -">① Natural Dyes (Half day) 9:00AM -</option>
+                        <option value="② Natural Dyes (Half day) 1:30PM -">② Natural Dyes (Half day) 1:30PM -</option>
+                        <option value="③ Natural Dyes & Weaving (Half day) 9:00AM -">③ Natural Dyes &amp; Weaving (Half day) 9:00AM -</option>
+                        <option value="④ Natural Dyes & Weaving (Half day) 1:30PM -">④ Natural Dyes &amp; Weaving (Half day) 1:30PM -</option>
+                        <option value="⑤ Natural Dyes & Weaving (Full day) 9:00AM -">⑤ Natural Dyes &amp; Weaving (Full day) 9:00AM -</option>
+                        <option value="⑥ Weaving Only (Half day) 9:00AM -">⑥ Weaving Only (Half day) 9:00AM -</option>
+                        <option value="⑦ Weaving Only (Half day) 1:30PM -">⑦ Weaving Only (Half day) 1:30PM -</option>
+                        <option value="⑧ Weaving Only (Full day) 9:00AM -">⑧ Weaving Only (Full day) 9:00AM -</option>
                     </select>
+                </div>
+
+                <!-- 7. 人数（大人） -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <label for="adults" class="form-label fw-bold">Number of Adults <span class="text-danger">*</span></label>
+                    <input type="number" id="adults" name="Adults" min="1" max="50" value="1" placeholder="Adults" required>
+                </div>
+
+                <!-- 8. 人数（子供） -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <label for="children" class="form-label fw-bold">Number of Children</label>
+                    <input type="number" id="children" name="Children" min="0" max="50" value="0" placeholder="Children (0 if none)">
+                </div>
+
+                <!-- 備考（任意） -->
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <label for="notes" class="form-label fw-bold">Notes / Questions (Optional)</label>
+                    <input type="text" id="notes" name="Notes" placeholder="Any special requests">
+                </div>
+
+                <div class="col-12 text-center p-4">
+                    <button type="submit" class="btn btn-own px-5 py-2 fw-bold">Submit</button>
                 </div>
             </form>
         </div>
-        <div class="row">
-            <div class="col-12 text-center p-4">
-                <input type="submit" value="Submit" class="btn btn-own ">
-            </div>
-        </div>
-        </div>
     </section>
 
-
-    <!-- Pricing section started here -->
-    <section class="pricing">
+        <!-- Entrance Guide Section (replaces Instructor section) -->
+    <section id="entrance" class="instructor-section py-5">
         <div class="container">
-            <div class="content text-center">
-                <span>Get Special Offer</span>
-                <h2 class="p-3">Our Pricing</h2>
-            </div>
-            <div class="row">
-                <div class="col-lg-4 col-md-6 col-sm-12">
-                    <div class="box">
-                        <div class="box-heading">
-                            <span>20% off</spna>
-                                <h1>$ 199</h1>
-                                <h5>Personal Driving</h5>
-                        </div>
-                        <div class="box-list-item">
-                            <p>Full course theoty</p>
-                            <p>Full driving course</p>
-                            <p>Training in first aid</p>
-                            <p>Practical sessions</p>
-                            <p>Psychological support</p>
-                        </div>
-                        <div class="box-btn btn-own">
-                            <a href="#">Get Started</a>
-                        </div>
-
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-12">
-                    <div class="box">
-                        <div class="box-heading">
-                            <span>20% off</spna>
-                                <h1>$ 199</h1>
-                                <h5>Personal Driving</h5>
-                        </div>
-                        <div class="box-list-item">
-                            <p>Full course theoty</p>
-                            <p>Full driving course</p>
-                            <p>Training in first aid</p>
-                            <p>Practical sessions</p>
-                            <p>Psychological support</p>
-                        </div>
-                        <div class="box-btn btn-own">
-                            <a href="#">Get Started</a>
-                        </div>
-
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-12">
-                    <div class="box">
-                        <div class="box-heading">
-                            <span>20% off</spna>
-                                <h1>$ 199</h1>
-                                <h5>Personal Driving</h5>
-                        </div>
-                        <div class="box-list-item">
-                            <p>Full course theoty</p>
-                            <p>Full driving course</p>
-                            <p>Training in first aid</p>
-                            <p>Practical sessions</p>
-                            <p>Psychological support</p>
-                        </div>
-                        <div class="box-btn btn-own">
-                            <a href="#">Get Started</a>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Instructor section -->
-    <section class="instructor-section">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-10 col-md-10 col-sm-12">
+            <div class="row align-items-center mb-4">
+                <div class="col-12">
                     <div class="content text-left">
-                        <span>Our Great Team</span>
-                        <h2>Our Instructors</h2>
+                        <span>Access &amp; Arrival</span>
+                        <h2>About the entrance to the Houeyhong Center</h2>
+                        <p class="paragraph mb-0">Houeyhong center main entrance</p>
                     </div>
-                </div>
-                <div class="col-lg-2 col-md-2 col-sm-12 my-4">
-                    <a href="#" class="btn btn-own">View All</a>
                 </div>
             </div>
+
+            <!-- 1. 大きな写真（ルート案内図） -->
+            <div class="row mb-4">
+                <div class="col-12">
+                    <figure class="mb-2">
+                        <img src="img/entrance-map.jpg" alt="Houeyhong Center entrance route map"
+                            class="img-fluid w-100 rounded border" style="max-height: 520px; object-fit: cover;">
+                        <figcaption class="small text-muted mt-2">
+                            Route overview from the main road (①) to the main entrance gate (②) and workshop area (③).
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 2. 半分サイズの写真 ＋ 補足テキスト -->
+            <div class="row align-items-center g-4 mb-5">
+                <div class="col-lg-6 col-md-6 col-sm-12">
+                    <figure class="mb-0">
+                        <img src="img/entrance-gate.jpg" alt="Photo of the main entry gate of Houeyhong Center"
+                            class="img-fluid w-100 rounded border" style="max-height: 320px; object-fit: cover;">
+                        <figcaption class="small text-muted mt-2">
+                            ↑ Photo of the main entry gate (②) of the Houeyhong Center.
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12">
+                    <div class="p-4 rounded border bg-light">
+                        <h3 class="h5 mb-3">Arrival Notes</h3>
+                        <p class="mb-2">
+                            The main entrance to our center is located at the spot shown on the map (photo ②).
+                            If you are arriving by taxi or other transportation, please enter through this main gate (②)
+                            and follow the road inside the premises to reach our facility (workshop ③).
+                        </p>
+                        <p class="mb-2">
+                            <strong>Transport notice:</strong> Pick-up / shuttle service is currently unavailable.
+                            Please use ride-hailing apps such as Loca, InDrive, or Kokkok when visiting.
+                        </p>
+                        <p class="mb-0 small text-muted">
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Googleマップ埋め込み -->
             <div class="row">
-                <div class="col-lg-6 col-md-6 col-sm-12 instructor-box">
-                    <div class="row instructor-wrap">
-                        <div class="col-5 instructor-img">
-                            <img src="img/team-1.webp" alt="">
-                        </div>
-                        <div class="col-7 instructor-details">
-                            <h3>DAVID WARNER</h3>
-                            <span>Instructor</span>
-                            <p>Morbi accumsan ipsum velit. Nam nec tellus a odio tincidunt auctor.</p>
-                            <div class="instructor-social">
-                                <a href=""><i class="fab fa-facebook"></i></a>
-                                <a href=""><i class="fab fa-instagram"></i></a>
-                                <a href=""><i class="fab fa-twitter"></i></a>
-                                <a href=""><i class="fab fa-dribbble"></i></a>
-                            </div>
-                        </div>
+                <div class="col-12">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center mb-2 gap-2">
+                        <h3 class="h5 mb-0">Google Map</h3>
+                        <a href="https://maps.app.goo.gl/4As9Bjr7WJFRxxd49" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-own btn-sm">
+                            Open the Google maps
+                        </a>
                     </div>
-                </div>
-                <div class="col-lg-6 col-md-6 col-sm-12 instructor-box">
-                    <div class="row instructor-wrap">
-                        <div class="col-5 instructor-img">
-                            <img src="img/team-2.webp" alt="">
-                        </div>
-                        <div class="col-7 instructor-details">
-                            <h3>DAVID WARNER</h3>
-                            <span>Instructor</span>
-                            <p>Morbi accumsan ipsum velit. Nam nec tellus a odio tincidunt auctor.</p>
-                            <div class="instructor-social">
-                                <a href=""><i class="fab fa-facebook"></i></a>
-                                <a href=""><i class="fab fa-instagram"></i></a>
-                                <a href=""><i class="fab fa-twitter"></i></a>
-                                <a href=""><i class="fab fa-dribbble"></i></a>
-                            </div>
-                        </div>
+                    <div class="ratio ratio-16x9 rounded border overflow-hidden bg-light">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d655.0206238413047!2d102.61721897518778!3d18.023020941495375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3124439d42862f79%3A0xa6effd369e74449c!2sHoueyhong%20Center%20Entry%20Gate!5e1!3m2!1sja!2sla!4v1798095730267!5m2!1sja!2sla" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Houeyhong Center Google Map">
+                        </iframe>
                     </div>
-                </div>
-                <div class="col-lg-6 col-md-6 col-sm-12 instructor-box">
-                    <div class="row instructor-wrap">
-                        <div class="col-5 instructor-img">
-                            <img src="img/team-3.webp" alt="">
-                        </div>
-                        <div class="col-7 instructor-details">
-                            <h3>DAVID WARNER</h3>
-                            <span>Instructor</span>
-                            <p>Morbi accumsan ipsum velit. Nam nec tellus a odio tincidunt auctor.</p>
-                            <div class="instructor-social">
-                                <a href=""><i class="fab fa-facebook"></i></a>
-                                <a href=""><i class="fab fa-instagram"></i></a>
-                                <a href=""><i class="fab fa-twitter"></i></a>
-                                <a href=""><i class="fab fa-dribbble"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 col-md-6 col-sm-12 instructor-box">
-                    <div class="row instructor-wrap">
-                        <div class="col-5 instructor-img">
-                            <img src="img/team-4.webp" alt="">
-                        </div>
-                        <div class="col-7 instructor-details">
-                            <h3>DAVID WARNER</h3>
-                            <span>Instructor</span>
-                            <p>Morbi accumsan ipsum velit. Nam nec tellus a odio tincidunt auctor.</p>
-                            <div class="instructor-social">
-                                <a href=""><i class="fab fa-facebook"></i></a>
-                                <a href=""><i class="fab fa-instagram"></i></a>
-                                <a href=""><i class="fab fa-twitter"></i></a>
-                                <a href=""><i class="fab fa-dribbble"></i></a>
-                            </div>
-                        </div>
-                    </div>
+                    <p class="small text-muted mt-2 mb-0">
+                        Pin link: <a href="https://maps.app.goo.gl/4As9Bjr7WJFRxxd49" target="_blank"
+                            rel="noopener noreferrer">https://maps.app.goo.gl/4As9Bjr7WJFRxxd49</a>
+                    </p>
                 </div>
             </div>
         </div>
     </section>
+
 
     <!-- Footer Section -->
-    <footer class="footer">
+    <footer class="footer py-5">
         <div class="container">
             <div class="row footer-wrap">
                 <div class="col-lg-3 col-md-6 col-sm-12 footer-details">
                     <h3>Company</h3>
-                    <a href="#">About Us</a>
-                    <a href="#">Company</a>
-                    <a href="#">Press & Blog</a>
-                    <a href="#">Privacy Policy</a>
-                    <a href="#">Faq</a>
+                    <a href="#about">About Us</a>
+                    <a href="#workshop">Workshop</a>
+                    <a href="#contact">Contact</a>
                 </div>
                 <div class="col-lg-3 col-md-6 col-sm-12 footer-details">
                     <h3>Courses</h3>
-                    <a href="#">Winter driving</a>
-                    <a href="#">Program for seniors</a>
-                    <a href="#">Adult in car lesons</a>
-                    <a href="#">Defensive driving</a>
-                    <a href="#">Stick shit lessons</a>
+                    <a href="#workshop">Winter driving</a>
+                    <a href="#workshop">Program for seniors</a>
+                    <a href="#workshop">Adult in car lessons</a>
+                    <a href="#workshop">Defensive driving</a>
+                    <a href="#workshop">Manual driving lessons</a>
                 </div>
                 <div class="col-lg-3 col-md-6 col-sm-12 footer-details">
-                    <h3>USEFUL LINKS</h3>
-                    <a href="#">Home</a>
-                    <a href="#">Drupal Themes</a>
-                    <a href="#">WordPress Themes</a>
-                    <a href="#">Support</a>
-                    <a href="#">Services</a>
+                    <img src="img/logo.jpeg." alt="Logo.jpeg" class="mb-2" style="max-height: 100px;">
+                    <a href="#contact">Address : Lane22, Houayhong Village, Chanthabury District, Vientiane Capital, Lao P.D.R</a>
+                    <a href="#contact">Phone : +(856) 020 9799 5458 / +(856) 020 5499 1115 </a>
+                    <a href="#contact">Email : houeyhong98@gmail.com</a>
                 </div>
-                <div class="col-lg-3 col-md-6 col-sm-12 footer-details">
-                    <img src="img/footer-logo.webp">
-                    <a href="#">Address : 15 Division Street, New York, NY 12032, United States of America</a>
-                    <a href="#">Phone : +0 (123) 456789</a>
-                    <a href="#">Email : Kaseo@gmail.com</a>
-                    <a href="#">Fax : +8 (123) 456 789</a>
-                </div>
-
             </div>
-            <div class="footer-copyright">
-                <span>Copyright &copy 2021 All rights reserveed By Al Siam</span>
+            <div class="footer-copyright mt-4 pt-3 border-top">
+                <span>Copyright &copy; 2021 All rights reserved By Al Siam</span>
             </div>
         </div>
     </footer>

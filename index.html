@@ -6,6 +6,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
+    <!-- Favicon -->
+    <link rel="icon" href="logo.jpeg">
+
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
@@ -134,6 +137,14 @@
             background-color: var(--light-gray) !important;
         }
 
+        /* Workshop Photos */
+        .workshop-photo {
+            width: 100% !important;
+            height: 240px !important;
+            object-fit: cover !important;
+            display: block;
+        }
+
         .box {
             background-color: #ffffff !important;
             border: 1px solid var(--border-gray);
@@ -141,11 +152,15 @@
             padding: 1.5rem;
         }
 
-        .application-form input,
+        .application-form input[type="text"],
+        .application-form input[type="email"],
+        .application-form input[type="tel"],
+        .application-form input[type="date"],
+        .application-form input[type="number"],
         .application-form select {
             width: 100%;
             padding: 0.6rem 0.75rem;
-            margin-bottom: 1rem;
+            margin-bottom: 0.5rem;
             background-color: var(--light-gray);
             border: 1px solid var(--border-gray);
             border-radius: 6px;
@@ -177,7 +192,7 @@
         <div class="row align-items-center">
             <div class="col-3 logoSection p-2">
                 <a href="#home" aria-label="Home">
-                    <img src="logo.jpeg" class="imgLogo p-2" alt="Company Logo">
+                    <img src="logo.jpeg" class="imgLogo p-2" alt="Houeyhong Center Logo">
                 </a>
             </div>
             <div class="col-9">
@@ -224,8 +239,7 @@
         </div>
     </section>
 
-    <!-- Feature Section started -->
-        <!-- Feature Section started -->
+    <!-- Workshop Section started -->
     <section id="workshop" class="feature py-5">
         <div class="container">
             <div class="row mb-4">
@@ -243,7 +257,7 @@
                 <!-- 1. Natural Dyes -->
                 <div class="col-lg-4 col-md-4 col-sm-12">
                     <div class="workshop-photo-card h-100 border rounded overflow-hidden bg-white shadow-sm">
-                        <img src="Natural%20Dyes.jpg" alt="Natural Dyes" class="w-100 workshop-photo">
+                        <img src="Natural-Dyes.jpg" alt="Natural Dyes" class="w-100 workshop-photo">
                         <div class="p-3 text-center">
                             <h3 class="h5 mb-0">Natural Dyes</h3>
                         </div>
@@ -253,7 +267,7 @@
                 <!-- 2. Natural Dyes & Weaving -->
                 <div class="col-lg-4 col-md-4 col-sm-12">
                     <div class="workshop-photo-card h-100 border rounded overflow-hidden bg-white shadow-sm">
-                        <img src="Natural%20Dyes%20%26%20%20Weaving.jpg" alt="Natural Dyes & Weaving" class="w-100 workshop-photo">
+                        <img src="Natural-Dye-Weaving.jpg" alt="Natural Dyes & Weaving" class="w-100 workshop-photo">
                         <div class="p-3 text-center">
                             <h3 class="h5 mb-0">Natural Dyes &amp; Weaving</h3>
                         </div>
@@ -273,19 +287,17 @@
         </div>
     </section>
 
-
     <!-- Welcome / About section started -->
     <section id="about" class="container welcome py-5">
         <div class="row align-items-center">
             <div class="col-lg-6 col-md-12 col-sm-12 welcome-img">
-                <img src="img/lessons menu.jpeg" alt="" class="img-fluid rounded">
+                <img src="img/lessons%20menu.jpeg" alt="Special Lessons Menu" class="img-fluid rounded">
             </div>
             <div class="col-lg-6 col-md-12 col-sm-12 shadow-wrap">
                 <div class="content content-center">
                     <span>Special lessons</span>
                     <h2>looking for lessons?</h2>
-                    <p class="paragraph">﻿For textile enthusiasts who are  keen to master more advanced techniques, we have 1-3 day courses in the resistance dye weaving method, ikat, and an intensive 6 day or 1 month course in natural colours.
-                    </p>
+                    <p class="paragraph">For textile enthusiasts who are keen to master more advanced techniques, we have 1-3 day courses in the resistance dye weaving method, ikat, and an intensive 6 day or 1 month course in natural colours.</p>
                     <a href="#contact" class="btn btn-own">Learn More</a>
                 </div>
             </div>
@@ -293,7 +305,6 @@
     </section>
 
     <!-- Contact Form Started -->
-        <!-- Contact Form Started -->
     <section id="contact" class="application-form py-5">
         <div class="container">
             <div class="content text-center">
@@ -383,7 +394,7 @@
         </div>
     </section>
 
-        <!-- Entrance Guide Section (replaces Instructor section) -->
+    <!-- Entrance Guide Section -->
     <section id="entrance" class="instructor-section py-5">
         <div class="container">
             <div class="row align-items-center mb-4">
@@ -400,7 +411,7 @@
             <div class="row mb-4">
                 <div class="col-12">
                     <figure class="mb-2">
-                        <img src="img/img/entrance-gate.jpg" alt="Houeyhong Center entrance route map"
+                        <img src="img/entrance-map.jpg" alt="Houeyhong Center entrance route map"
                             class="img-fluid w-100 rounded border" style="max-height: 520px; object-fit: cover;">
                         <figcaption class="small text-muted mt-2">
                             Route overview from the main road (①) to the main entrance gate (②) and workshop area (③).
@@ -413,7 +424,7 @@
             <div class="row align-items-center g-4 mb-5">
                 <div class="col-lg-6 col-md-6 col-sm-12">
                     <figure class="mb-0">
-                        <img src="entrance-map.jpg" alt="Photo of the main entry gate of Houeyhong Center"
+                        <img src="img/entrance-gate.jpg" alt="Photo of the main entry gate of Houeyhong Center"
                             class="img-fluid w-100 rounded border" style="max-height: 320px; object-fit: cover;">
                         <figcaption class="small text-muted mt-2">
                             ↑ Photo of the main entry gate (②) of the Houeyhong Center.
@@ -428,11 +439,9 @@
                             If you are arriving by taxi or other transportation, please enter through this main gate (②)
                             and follow the road inside the premises to reach our facility (workshop ③).
                         </p>
-                        <p class="mb-2">
+                        <p class="mb-0">
                             <strong>Transport notice:</strong> Pick-up / shuttle service is currently unavailable.
                             Please use ride-hailing apps such as Loca, InDrive, or Kokkok when visiting.
-                        </p>
-                        <p class="mb-0 small text-muted">
                         </p>
                     </div>
                 </div>
@@ -445,12 +454,12 @@
                         <h3 class="h5 mb-0">Google Map</h3>
                         <a href="https://maps.app.goo.gl/4As9Bjr7WJFRxxd49" target="_blank" rel="noopener noreferrer"
                             class="btn btn-own btn-sm">
-                            Open the Google maps
+                            Open in Google Maps
                         </a>
                     </div>
                     <div class="ratio ratio-16x9 rounded border overflow-hidden bg-light">
                         <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d655.0206238413047!2d102.61721897518778!3d18.023020941495375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3124439d42862f79%3A0xa6effd369e74449c!2sHoueyhong%20Center%20Entry%20Gate!5e1!3m2!1sja!2sla!4v1798095730267!5m2!1sja!2sla" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d655.0206238413047!2d102.61721897518778!3d18.023020941495375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3124439d42862f79%3A0xa6effd369e74449c!2sHoueyhong%20Center%20Entry%20Gate!5e1!3m2!1sja!2sla!4v1798095730267!5m2!1sja!2sla"
                             style="border:0;"
                             allowfullscreen=""
                             loading="lazy"
@@ -467,34 +476,34 @@
         </div>
     </section>
 
-
     <!-- Footer Section -->
     <footer class="footer py-5">
         <div class="container">
-            <div class="row footer-wrap">
-                <div class="col-lg-3 col-md-6 col-sm-12 footer-details">
-                    <h3>Company</h3>
-                    <a href="#about">About Us</a>
+            <div class="row footer-wrap g-4">
+                <div class="col-lg-4 col-md-6 col-sm-12 footer-details">
+                    <h3>Menu</h3>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
                     <a href="#workshop">Workshop</a>
+                    <a href="#entrance">Entrance Guide</a>
                     <a href="#contact">Contact</a>
                 </div>
-                <div class="col-lg-3 col-md-6 col-sm-12 footer-details">
-                    <h3>Courses</h3>
-                    <a href="#workshop">Winter driving</a>
-                    <a href="#workshop">Program for seniors</a>
-                    <a href="#workshop">Adult in car lessons</a>
-                    <a href="#workshop">Defensive driving</a>
-                    <a href="#workshop">Manual driving lessons</a>
+                <div class="col-lg-4 col-md-6 col-sm-12 footer-details">
+                    <h3>Workshops</h3>
+                    <a href="#workshop">Natural Dyes</a>
+                    <a href="#workshop">Natural Dyes &amp; Weaving</a>
+                    <a href="#workshop">Weaving Only</a>
+                    <a href="#about">Special Ikat &amp; Intensive Courses</a>
                 </div>
-                <div class="col-lg-3 col-md-6 col-sm-12 footer-details">
-                    <img src="logo.jpeg." alt="Logo.jpeg" class="mb-2" style="max-height: 100px;">
-                    <a href="#contact">Address : Lane22, Houayhong Village, Chanthabury District, Vientiane Capital, Lao P.D.R</a>
-                    <a href="#contact">Phone : +(856) 020 9799 5458 / +(856) 020 5499 1115 </a>
-                    <a href="#contact">Email : houeyhong98@gmail.com</a>
+                <div class="col-lg-4 col-md-12 col-sm-12 footer-details">
+                    <img src="logo.jpeg" alt="Houeyhong Center Logo" class="mb-2" style="max-height: 80px;">
+                    <a href="#entrance">Address : Lane22, Houayhong Village, Chanthabury District, Vientiane Capital, Lao P.D.R</a>
+                    <a href="tel:+8562097995458">Phone : +(856) 020 9799 5458 / +(856) 020 5499 1115</a>
+                    <a href="mailto:houeyhong98@gmail.com">Email : houeyhong98@gmail.com</a>
                 </div>
             </div>
             <div class="footer-copyright mt-4 pt-3 border-top">
-                <span>Copyright &copy; 2021 All rights reserved By Al Siam</span>
+                <span>&copy; Houay Hong Vocational Training Center for Women</span>
             </div>
         </div>
     </footer>
